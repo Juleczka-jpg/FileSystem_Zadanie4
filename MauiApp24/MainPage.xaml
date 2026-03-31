@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp24.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="System Notatek (Eksport/Import)" 
+                   HorizontalOptions="Center" />
+
+            <Button Text="Importuj" 
+                    Clicked="OnImportClicked"/>
+            
+            <Label x:Name="StatusLabel" 
+                   Text="Oczekiwanie na działanie..."/>
+
+            <Frame BorderColor="Gray" Padding="5">
+                <Editor x:Name="NotesEditor" 
+                Placeholder="Wpisz swoje notatki (każda linia to osobna notatka)..." 
+                HeightRequest="250" 
+                AutoSize="Disabled" />
+            </Frame>
+
+            <Button Text="Eksportuj" 
+                Clicked="OnExportClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
